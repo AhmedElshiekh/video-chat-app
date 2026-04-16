@@ -1,0 +1,13 @@
+[package]
+name = "iroh_video_app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# النسخة الموحدة لعام 2026 والتي تشمل كل ميزات الشبكة
+iroh = { version = "0.99", features = ["net"] }
+tokio = { version = "1", features = ["full"] }
+anyhow = "1.0"
+futures-util = "0.3"
+bytes = "1.0" # لمعالجة باكتات الفيديو بكفاءة
+serde = { version = "1.0", features = ["derive"] }
